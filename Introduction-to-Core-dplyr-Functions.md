@@ -13,7 +13,7 @@ flights |>
   select(arr_delay, dep_time, carrier)
 
 
-
+---
 
 Key Takeaways
 1. `select()` → choose variables
